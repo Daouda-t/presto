@@ -1,0 +1,66 @@
+[
+{
+"id": 1,
+"name": "bodycon dress",
+"category": "abbigliemennto",
+"price": "24.90"
+
+
+},
+{
+"id": 2,
+"name": "Rubber Case for AirPods",
+"category": "Elettronica",
+"price": "42.90"
+
+},
+{
+"id": 3,
+"name": "toyota",
+"category": "motori",
+"price": "3400"
+
+},
+{
+"id": 4,
+"name": "gym bag",
+"category": "abbigliemennto",
+"price": "54.90"
+
+},
+{
+"id": 5,
+"name": "camione",
+"category": "machina",
+"price": "5000"
+},
+{
+"id": 6,
+"name": "iphone 16 pro Max",
+"category": "Elettronica",
+"price": "1162.00"
+
+},
+{
+"id": 7,
+"name": "banana",
+"category": "fruitta",
+"price": "2.99"
+
+},
+{
+"id": 8,
+"name": "bilocali",
+"category": "mobbiliare",
+"price": "45.700"
+
+},
+{
+"id": 9,
+"name": "impastatrice",
+"category": "Elettronica",
+"price": "987.00"
+
+}
+
+]
